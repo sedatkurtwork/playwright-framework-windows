@@ -1,0 +1,20 @@
+{
+  "folders": [
+	{
+		"path": "../playwright-automation-sk"
+	},
+	{
+		"path": "."
+	},
+	{
+		"path": "../../Self Enrollment Portal/features/getting-started"
+	},
+	{
+		"path": "../../Self Enrollment Portal/features/payment-plans"
+	},
+	{
+		"path": "../../Self Enrollment Portal/features/submitting-payments"
+	}
+],
+  "settings": {}
+}

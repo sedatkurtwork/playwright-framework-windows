@@ -1,0 +1,117 @@
+Week03 Review
+    Topics:
+        Playwright Review
+        Extra Perplexity Spaces
+
+Come back at 11:45 AM EST
+
+SEP Practice Tasks:
+    1. Automate the entire checkout process (start application, payment plan, submit payment).
+
+    2. Start Aplication test cases:
+        2.1 Verify that clicking the Terms & Conditions link opens a new Terms & Conditions tab.
+        2.2 Verify that the first stepper is blue initially and changes to green once Step 1 is completed.
+        2.3 Verify that personal input fields are enabled and accept user input.
+
+
+Next Week: 
+    Module 4: Running playwright with Jenkins (3 hours)
+
+    Manual tetsing assignment (14 SEP user stories)
+
+    Write Test Cases
+
+    Live Class: Jenkins, demo,  fixtures: request & baseURL, Browser, Context
+
+
+Next Next Week: Project Implementation Week
+    Module 5: Playwright with Cucumber (BDD Framework) (3 hours)
+
+    Work on the automation of SEP User stories
+
+    Playwright TDD framework
+
+    Live Class: 1 user story
+
+
+Next Next Next Week: TypeScript
+    Playwright BDD Framework with TypeScript
+    Playwright TDD Framework with TypeScript ===> Standard for playwright
+
+    Template-Automation Framework:
+        language: TypeScript
+        tool: Playwright
+        parallel, crossbrowser, headless/headed, mobile (for Web app), retries, UI, API, POM, Singleton
+
+
+
+Keywords In Gherkin:
+    Feature: for giving the feature name & feature description
+
+     Background: is for pre-requisit steps for all the scenarios in this feature.
+        Given is for pre-requisit step for all the scenarios in this feature.
+
+    Scenario: Test Case Name
+        Given is for pre-requisit step for this test Case
+        And is for additional pre-requisit step for this test Case
+        When is for action step to be performed for this test Case
+        And is for additional action step to be performed for this test Case
+        Then is for validation step to verify the result of the action step
+        And is for additional action step to be performed for this test Case
+        
+    Scenario Outline
+    Example
+    
+
+    #: for comments
+
+
+==============================
+
+Test case: verify that all the links under the ul tag are displayed and enabled.
+    step1: Open chrome browser
+    step2: Navigate to "https://practice.cydeo.com/"
+    step3: The title should be "Practice"
+    step4: Locate all the links under the ul HTML tag
+    step5: Verify there are exactly 50 links
+    step6: Verify all the links are visible and clickable 
+
+Here is the xpath locator for locating the links elements that are under the ul tag: 
+//ul[@class='list-group']/li/a
+
+
+Task: verify the next button is visible and clickable
+    step1: Open chrome browser
+    Step2: Navigate to the URL "https://www.example.com"
+    step3: Enter the username in username inputbox
+    step4: Enter the password in password inputbox
+    step5: Click login button
+    step6: verify that user is landed on home page
+    step7: verify that the next button on home page is visible and clickable
+
+
+Task: Send a get request and verify the status code, content-type, json body
+    Step 1: Set the base URL to "http://api.example.com"
+    Step 2: send a GET request to "/emapleEndPoint"
+    Step 3: Verify that status code is 200
+    Step 4: Verify that the content-type is application/json
+    Step 5: Verify that the id is "A05"
+    Step 6: Verify that the firtName is "Josh"
+    Step 7: Verify that the lastName is "Jeremy
+
+
+Task: Send a post request
+    Step 1: Set the base URL to "http://api.example.com"
+    Step 2: send a POST request to "/emapleEndPoint" with the body:
+    {
+    "firstname": "Muhtar",
+    "lastName": "Mahmut"
+    }
+    Step 3: Verify that status code is 201
+    Step 4: Verify that the content-type is application/json
+
+
+body:{
+    "firstname": "Muhtar",
+    "lastName": "Mahmut"
+}
